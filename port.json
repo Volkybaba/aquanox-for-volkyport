@@ -1,0 +1,24 @@
+{
+  "attr": {
+    "arch": ["aarch64"],
+    "availability": "paid",
+    "desc": "AquaNox (2001, Massive Development) - underwater action, running via Box86+Box64+Wine. No game data included.",
+    "genres": ["action"],
+    "image": null,
+    "inst": "Requires your own AquaNox game data (GOG release). Copy the game data into the aquanox folder. Controls: left stick moves, right stick looks, A fires, X confirms.",
+    "min_glibc": "2.38",
+    "porter": ["Volkan"],
+    "title": "AquaNox"
+  },
+  "desc_md": null,
+  "exp": false,
+  "inst_md": null,
+  "items": ["aquanox.sh", "aquanox"],
+  "items_opt": null,
+  "name": "aquanox.zip",
+  "reqs": [],
+  "rtr": false,
+  "runtime": [],
+  "store": [],
+  "version": 4
+}

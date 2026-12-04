@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./aquanox.sh</path>
+    <name>AquaNox</name>
+    <image>./aquanox/screenshot.png</image>
+    <desc>AquaNox (2001, Massive Development) - underwater action, running via Box86+Box64+Wine. No game data included.</desc>
+    <releasedate>20011130T000000</releasedate>
+    <developer>Massive Development</developer>
+    <publisher>JoWooD</publisher>
+    <genre>Simulation</genre>
+  </game>
+</gameList>

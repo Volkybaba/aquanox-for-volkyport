@@ -1,0 +1,38 @@
+# AquaNox - RG353V gamepad (gptokeyb v2)
+# v2: D-pad oklar -> WASD. Ok tuslari oyunda yavas algilaniyor (menu yolu),
+# WASD hizli hareket yolu (sol cubukla ayni). Menu gezintisi sag cubuk (fare) + X ile.
+# v1'den tek fark: dpad satirlari. Diger her sey ayni.
+
+deadzone = 8500
+mouse_scale = 4000
+mouse_delay = 8
+mouse_slow_scale = 40
+
+left_analog_up = w
+left_analog_down = s
+left_analog_left = a
+left_analog_right = d
+
+right_analog_up = mouse_movement_up
+right_analog_down = mouse_movement_down
+right_analog_left = mouse_movement_left
+right_analog_right = mouse_movement_right
+
+dpad_up = w
+dpad_down = s
+dpad_left = a
+dpad_right = d
+
+a = space
+b = v
+x = enter
+y = e
+l1 = tab
+r1 = c
+l2 = f
+r2 = r
+l3 = space
+r3 = enter
+start = esc
+select = esc
+back = esc
