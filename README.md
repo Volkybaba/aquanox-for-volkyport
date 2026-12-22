@@ -1,3 +1,5 @@
+**Discord:** https://discord.gg/5xEezr7ku | **Destek / Support:** [Ko-fi](https://ko-fi.com/volkytolky) · [Buy Me a Coffee](https://buymeacoffee.com/volkybaba) · [Patreon](https://patreon.com/volkytolky) · [YouTube](https://youtube.com/@Volkybaba)
+
 # AquaNox (Volkyport)
 
 AquaNox (2001, Massive Development) — Box86 + Box64 + Wine 10.12 ile RG353V'de çalışır.
