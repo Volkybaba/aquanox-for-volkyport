@@ -2,6 +2,8 @@
 
 # AquaNox (Volkyport)
 
+![Screenshot](screenshot.png)
+
 AquaNox (2001, Massive Development) — Box86 + Box64 + Wine 10.12 ile RG353V'de çalışır.
 
 ## Oyun dosyaları DAHİL DEĞİLDİR
